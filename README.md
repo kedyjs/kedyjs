@@ -1,23 +1,46 @@
-<h2 align="left">Hi @everyone <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> | kedy0#0 </h2>
-   <p align="left">Ben <a href="https://celikyalcinkaya.com/">uzi!</a>
-<p align="left">
-   <a href="https://discord.com/users/1053325177766822002" target"blank_"><img src="https://img.shields.io/badge/discord%20-7289DA.svg?&style=for-the-badge&logo=discord&logoColor=white"></a>
-   <a href="https://open.spotify.com/user/av1w9kp713t2uwm1xyvqrth63" target"blank_"><img src="https://img.shields.io/badge/Spotify%20-1ed760.svg?&style=for-the-badge&logo=spotify&logoColor=white"></a>
-   <a href="https://github.com/kedyjs" target"blank_"><img src="https://img.shields.io/badge/GitHub%20-191717.svg?&style=for-the-badge&logo=github&logoColor=white"></a>
-</p>
-<h3>Personal Information:</h3>
-<ul>
-  <li>💻 I am currently working on customized data sets and artificial intelligence projects </li>
-  <li>📫 You can contact with me from <a href="https://discord.com/users/1053325177766822002" target"blank_">Discord</a> or you can contact from <a href="https://instagram.com/uzytuc" target="_blank">Instagram </a> 🤹</li>
-</ul>
-<h3>Techs:</h3>
-<p style="float:right">
-   <code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
-   <code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png"></code>
-   <code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png"></code>
-   <code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png"></code>
-   <code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png"></code>
-   <code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png"></code>
-   <code><img height="20" src="https://camo.githubusercontent.com/c10bbec541caa795eee7a0ada0415e2fe7c04b4f89aaa8ebc76e1d1ac2ede1d6/68747470733a2f2f696d672e69636f6e73382e636f6d2f636f6c6f722f3435322f6d6f6e676f64622e706e67"></code>
+<a href="https://celikyalcinkaya.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cmy-monogram-white.svg">
+    <img src="assets/cmy-monogram-black.svg" alt="CMY monogram" width="72" height="72">
+  </picture>
+</a>
 
-</p>
+# Çelik Mert Yalçınkaya
+
+Software developer and founder of [Buzy Digital](https://buzydigital.me), a software and digital agency in Podgorica, Montenegro. Most people call me Uzay.
+
+I'm self-taught. I came to code through games, graphic design and Discord servers, and I still can't leave something alone until I know how it works.
+
+### Live products
+
+| | |
+|---|---|
+| [Menikod](https://menikod.me) | Digital menus for restaurants |
+| [Uredi](https://urediapp.me) | Appointments for salons |
+| [CafeBul](https://cafebul.com) | A café guide for Istanbul |
+| [Title Drift](https://titledrift.com) | Listing checks for Amazon sellers |
+| [tadaa!](https://tadaamne.com) | Personalised gifts, online store |
+| [MNE360](https://mne360.me) | News from Montenegro |
+| [Karadağ Son Dakika](https://karadagsondakika.me) | News from Montenegro, in Turkish |
+
+### In development
+
+- **[oyunpazarı](https://celikyalcinkaya.com/projects/oyunpazari)**: a marketplace for game items
+- **[Fleet software](https://celikyalcinkaya.com/projects/fleet-software)**: bookings and vehicles for rental companies
+- **[No Fake Farm](https://celikyalcinkaya.com/projects/no-fake-farm)** and **[No Fake Defense](https://celikyalcinkaya.com/projects/no-fake-defense)**: two mobile games made with Three.js
+
+These are closed source, so you won't find them in my repositories. My site explains [how they are built](https://celikyalcinkaya.com/projects).
+
+### Open source
+
+- [discord-advanced-regex](https://github.com/kedyjs/discord-advanced-regex): AutoMod patterns against invite links, emoji spam and hidden links
+- [discord-protocols](https://github.com/kedyjs/discord-protocols): an unofficial list of Discord app protocols
+- [X-O-X-AI](https://github.com/kedyjs/X-O-X-AI): tic-tac-toe against a minimax opponent, in Python
+
+### Community
+
+I run [The AUTR](https://discord.gg/amongusturkiye), a Turkish-speaking gaming community on Discord with more than 100,000 members, and write the bots behind it.
+
+### Find me
+
+[celikyalcinkaya.com](https://celikyalcinkaya.com) · [LinkedIn](https://www.linkedin.com/in/celikyalcinkaya/) · [Instagram](https://www.instagram.com/kedy.dev/) · [Behance](https://www.behance.net/celikyalcinkaya) · [hello@celikyalcinkaya.com](mailto:hello@celikyalcinkaya.com)
